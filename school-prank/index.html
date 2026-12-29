@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#1e88e5">
+<title>Школьный пранк-симулятор</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="hudCool">😎 0</div>
+  <div id="hudHunger">🍽 30%</div>
+  <div id="hudCalls">📞 0</div>
+  <div id="hudRemarks">⚠️ 0</div>
+  <div id="hudPhase">📚</div>
+  <div id="hudDay">⏳</div>
+</div>
+
+<div id="joy" class="hidden"><div id="knob"></div></div>
+
+<div id="btns" class="hidden">
+  <button id="btnSecond">😀</button>
+  <button id="btnSound">📱</button>
+  <button id="btnAction"></button>
+</div>
+
+<div id="toast"></div>
+
+<div id="menu" class="screen">
+  <h1>🏫 Школьный пранк-сим</h1>
+  <p>Побег от учителей, еда под партой, списывание,<br>мем-звуки, ключи охранника и грубость завучу.</p>
+  <button id="btnOffline">🎮 Офлайн (против NPC)</button>
+  <button id="btnOnline" class="secondary">🌐 Онлайн (комнаты)</button>
+  <button id="btnHowto" class="secondary">❓ Как играть</button>
+</div>
+
+<div id="howto" class="screen hidden">
+  <h1>❓ Как играть</h1>
+  <p style="font-size:15px;line-height:1.5;max-width:340px">
+    🎮 Джойстик на телефоне или WASD/стрелки на ПК.<br><br>
+    📚 Во время урока не попадайся учителю на глаза — прячься под парту.<br>
+    🔔 На перемене гуляй свободно.<br>
+    ✍️ Списывай на уроках для крутости.<br>
+    🍔 Кормись в столовой или под партой.<br>
+    📱 Мем-звук отвлекает учителей — они идут на звук.<br>
+    🔑 Подкрадись к охраннику сзади и тырь ключи.<br>
+    🚪 Ключами открывай запертые кабинеты и забирай папки.<br>
+    💬 Груби завучу и директору или explainся — вызовут ли родителей.<br><br>
+    Клавиши ПК: Space — действие, Q — звук, E — второе действие.
+  </p>
+  <button id="btnHowtoBack">Назад</button>
+</div>
+
+<div id="onlinePanel" class="screen hidden">
+  <h1>🌐 Онлайн</h1>
+  <input id="nick" placeholder="Твоё имя" maxlength="12">
+  <button id="btnHost">Создать комнату</button>
+  <input id="roomCode" placeholder="Код комнаты" maxlength="4">
+  <button id="btnJoin" class="secondary">Войти по коду</button>
+  <div id="onlineStatus" style="font-size:14px;min-height:20px"></div>
+  <button id="btnOnlineBack" class="secondary">Назад</button>
+</div>
+
+<div id="dialog" class="screen hidden">
+  <div id="dialogText" style="font-size:17px;max-width:340px;line-height:1.5"></div>
+  <button id="btnGross">😈 Нагрубить</button>
+  <button id="btnExplain" class="secondary">🙄 Объясниться</button>
+</div>
+
+<div id="end" class="screen hidden">
+  <h1>🔔 Конец дня</h1>
+  <div id="endText" style="font-size:17px;line-height:1.6"></div>
+  <button id="btnRestart">🎮 Ещё день</button>
+</div>
+
+<script src="js/net.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
