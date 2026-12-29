@@ -1,0 +1,11 @@
+{
+  "name": "Школьный пранк-симулятор",
+  "short_name": "ПранкШкола",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#1e88e5",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
